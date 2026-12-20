@@ -1,0 +1,42 @@
+Parameter,Value,Units_Notes
+ctl_Ts,0.005,s (200 Hz)
+ctl_umax,0.05,N*m
+body_L0,0.05,m
+body_l1,0.06,m
+body_m1,0.01,kg (PDF)
+body_J0,1.4e-05,kg*m^2 (PDF)
+body_J1,3.6e-05,kg*m^2 (PDF)
+body_b0,0.000212,N*m*s/rad
+body_b1,4.464e-08,N*m*s/rad
+hw_board,Mega2560,target
+hw_com_port,COM10,serial
+hw_arm_cpr,1496,counts/rev (4x)
+hw_pend_cpr,2400,counts/rev (4x)
+hw_arm_dir_sign,1,sign
+hw_pend_dir_sign,1,sign
+hw_motor_dir_sign,1,sign
+hw_vel_fc,25,Hz
+hw_T_max,0.045,N*m @ 100% PWM
+hw_pwm_deadzone,32,PWM [0..255]
+hw_u_deadband,0.0012,N*m
+sw_G,0.010953,N*m (18.6g measured)
+sw_J,3.6e-05,kg*m^2
+sw_umax,0.045,N*m
+sw_kE,6,-
+sw_kc,0.002,N*m/rad
+sw_kcd,0.0005,N*m*s/rad
+sw_th0_max,1.6,rad
+cap_theta,0.55,rad
+cap_vel,18,rad/s
+rel_theta,0.8,rad
+rel_vel,20,rad/s
+lqr_K,[-0.00253 -0.00246 -0.07991 -0.00637],1x4 gain (dlqr @ 200Hz)
+pp_K,[-0.00191 -0.00195 -0.06662 -0.00525],1x4 gain (place @ 200Hz)
+pp_poles_hw,[0.1500+0.0000i  0.9930+0.0000i  0.9560+0.0180i  0.9560-0.0180i],discrete z-poles
+pid_kp_in,0.08,N*m/rad
+pid_ki_in,0.002,N*m/(rad*s)
+pid_kd_in,0.0064,N*m*s/rad
+pid_kp_out,-0.032,rad/rad
+pid_kd_out,-0.031,rad*s/rad
+pid_I_max,0.08,rad*s
+pid_aref_max,0.3,rad

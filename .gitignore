@@ -1,0 +1,22 @@
+# MATLAB / Simulink build & cache artifacts
+slprj/
+*_ert_rtw/
+*_grt_rtw/
+*.slxc
+*.mexw64
+*.mexa64
+*.autosave
+*.asv
+*.m~
+*.slx.r*
+*.slx.autosave
+
+# Temporary / Office lock files & compiled AVR binaries
+~$*.docx
+*.tmp
+*.log
+*.elf
+*.hex
+*.eep
+.DS_Store
+Thumbs.db
